@@ -1,7 +1,7 @@
 scoreboard players set #damage kohara.misc 10
 
 scoreboard players set #is_in_daylight stellarity.misc 0
-execute if predicate [{"condition":"minecraft:inverted","term":{"condition":"minecraft:time_check","value":{"min":12786,"max":23460},"period":24000}},{"condition":"minecraft:weather_check","raining":false,"thundering":false},{"condition":"minecraft:location_check","predicate":{"dimension":"minecraft:overworld","can_see_sky":true}}] run scoreboard players set #is_in_daylight stellarity.misc 1
+execute if predicate {"type":"minecraft:all_of","terms":[{type:"minecraft:inverted",term:{type:"minecraft:time_check",clock:"minecraft:overworld",value:{min:12786,max:23460},period:24000}},{"type":"minecraft:weather_check","raining":false,"thundering":false},{"type":"minecraft:location_check","predicate":{"dimension":"minecraft:overworld","can_see_sky":true}}]} run scoreboard players set #is_in_daylight stellarity.misc 1
 
 # Double damage to undead mobs
   scoreboard players set #mul stellarity.misc 2
@@ -19,7 +19,7 @@ execute if score #is_in_daylight stellarity.misc matches 1 run function stellari
 playsound minecraft:block.amethyst_cluster.break neutral @a[distance=0..] ~ ~ ~ 1 0.9
 playsound minecraft:block.amethyst_cluster.break neutral @a[distance=0..] ~ ~ ~ 1 1.2
 
-tag @p[distance=0.01..] add kohara.attacker
+execute unless entity @s[tag=stellarity.damage.empress_of_light.prismatic_bolts] run tag @p[distance=0.01..] add kohara.attacker
 
 data modify entity @s Fire set value 1s
 

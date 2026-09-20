@@ -1,24 +1,24 @@
-[
-  {
-    "function": "minecraft:set_components",
-    "components": {
-      "minecraft:charged_projectiles": [
-        {
-          "id": "minecraft:arrow",
-          "count": 1
-        }
-      ]
-    },
-    "conditions": [
-      {
-        "condition": "minecraft:all_of",
+{
+  "type": "minecraft:sequence",
+  "functions": [
+    {
+      "type": "minecraft:set_components",
+      "components": {
+        "minecraft:charged_projectiles": [
+          {
+            "id": "minecraft:arrow",
+            "count": 1
+          }
+        ]
+      },
+      "condition": {
+        "type": "minecraft:all_of",
         "terms": [
           {
-            "condition": "minecraft:entity_properties",
+            "type": "minecraft:entity_properties",
             "entity": "this",
             "predicate": {
-              "type_specific": {
-                "type": "minecraft:player",
+              "minecraft:type_specific/player": {
                 "gamemode": [
                   "survival",
                   "adventure"
@@ -27,9 +27,9 @@
             }
           },
           {
-            "condition": "inverted",
+            "type": "inverted",
             "term": {
-              "condition": "minecraft:entity_properties",
+              "type": "minecraft:entity_properties",
               "entity": "this",
               "predicate": {
                 "slots": {
@@ -49,44 +49,35 @@
           }
         ]
       }
-    ]
-  },
-  {
-    "function": "minecraft:set_components",
-    "components": {
-      "minecraft:charged_projectiles": [
-        {
-          "id": "minecraft:arrow",
-          "count": 1
-        },
-        {
-          "id": "minecraft:arrow",
-          "count": 1,
-          "components": {
-            "minecraft:intangible_projectile": {}
-          }
-        },
-        {
-          "id": "minecraft:arrow",
-          "count": 1,
-          "components": {
-            "minecraft:intangible_projectile": {}
-          }
-        }
-      ]
     },
-    "conditions": [
-      {
-        "condition": "minecraft:entity_properties",
+    {
+      "type": "minecraft:set_components",
+      "components": {
+        "minecraft:charged_projectiles": [
+          {
+            "id": "minecraft:arrow",
+            "count": 1
+          },
+          {
+            "id": "minecraft:arrow",
+            "count": 1,
+            "components": {
+              "minecraft:intangible_projectile": {}
+            }
+          },
+          {
+            "id": "minecraft:arrow",
+            "count": 1,
+            "components": {
+              "minecraft:intangible_projectile": {}
+            }
+          }
+        ]
+      },
+      "condition": {
+        "type": "minecraft:entity_properties",
         "entity": "this",
         "predicate": {
-          "type_specific": {
-            "type": "minecraft:player",
-            "gamemode": [
-              "survival",
-              "adventure"
-            ]
-          },
           "equipment": {
             "mainhand": {
               "items": [
@@ -100,34 +91,37 @@
                 ]
               }
             }
+          },
+          "minecraft:type_specific/player": {
+            "gamemode": [
+              "survival",
+              "adventure"
+            ]
           }
         }
       }
-    ]
-  },
-  {
-    "function": "minecraft:set_components",
-    "components": {
-      "minecraft:charged_projectiles": [
-        {
-          "id": "minecraft:arrow",
-          "count": 1,
-          "components": {
-            "minecraft:intangible_projectile": {}
-          }
-        }
-      ]
     },
-    "conditions": [
-      {
-        "condition": "minecraft:all_of",
+    {
+      "type": "minecraft:set_components",
+      "components": {
+        "minecraft:charged_projectiles": [
+          {
+            "id": "minecraft:arrow",
+            "count": 1,
+            "components": {
+              "minecraft:intangible_projectile": {}
+            }
+          }
+        ]
+      },
+      "condition": {
+        "type": "minecraft:all_of",
         "terms": [
           {
-            "condition": "minecraft:entity_properties",
+            "type": "minecraft:entity_properties",
             "entity": "this",
             "predicate": {
-              "type_specific": {
-                "type": "minecraft:player",
+              "minecraft:type_specific/player": {
                 "gamemode": [
                   "creative"
                 ]
@@ -135,9 +129,9 @@
             }
           },
           {
-            "condition": "inverted",
+            "type": "inverted",
             "term": {
-              "condition": "minecraft:entity_properties",
+              "type": "minecraft:entity_properties",
               "entity": "this",
               "predicate": {
                 "slots": {
@@ -157,46 +151,38 @@
           }
         ]
       }
-    ]
-  },
-  {
-    "function": "minecraft:set_components",
-    "components": {
-      "minecraft:charged_projectiles": [
-        {
-          "id": "minecraft:arrow",
-          "count": 1,
-          "components": {
-            "minecraft:intangible_projectile": {}
-          }
-        },
-        {
-          "id": "minecraft:arrow",
-          "count": 1,
-          "components": {
-            "minecraft:intangible_projectile": {}
-          }
-        },
-        {
-          "id": "minecraft:arrow",
-          "count": 1,
-          "components": {
-            "minecraft:intangible_projectile": {}
-          }
-        }
-      ]
     },
-    "conditions": [
-      {
-        "condition": "minecraft:entity_properties",
+    {
+      "type": "minecraft:set_components",
+      "components": {
+        "minecraft:charged_projectiles": [
+          {
+            "id": "minecraft:arrow",
+            "count": 1,
+            "components": {
+              "minecraft:intangible_projectile": {}
+            }
+          },
+          {
+            "id": "minecraft:arrow",
+            "count": 1,
+            "components": {
+              "minecraft:intangible_projectile": {}
+            }
+          },
+          {
+            "id": "minecraft:arrow",
+            "count": 1,
+            "components": {
+              "minecraft:intangible_projectile": {}
+            }
+          }
+        ]
+      },
+      "condition": {
+        "type": "minecraft:entity_properties",
         "entity": "this",
         "predicate": {
-          "type_specific": {
-            "type": "minecraft:player",
-            "gamemode": [
-              "creative"
-            ]
-          },
           "equipment": {
             "mainhand": {
               "items": [
@@ -210,9 +196,14 @@
                 ]
               }
             }
+          },
+          "minecraft:type_specific/player": {
+            "gamemode": [
+              "creative"
+            ]
           }
         }
       }
-    ]
-  }
-]
+    }
+  ]
+}

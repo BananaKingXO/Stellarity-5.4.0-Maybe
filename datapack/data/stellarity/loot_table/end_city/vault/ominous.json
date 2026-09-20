@@ -22,10 +22,11 @@
         {
           "type": "minecraft:loot_table",
           "value": "stellarity:item/material/enderite_shard",
-          "functions": [
+          "modifier": [
             {
-              "function": "minecraft:set_count",
+              "type": "minecraft:set_count",
               "count": {
+                "type": "minecraft:uniform",
                 "min": 4,
                 "max": 7
               }
@@ -55,15 +56,19 @@
           "value": "stellarity:end_city/vault/ominous/unique"
         }
       ],
-      "conditions": [
-        {
-          "condition": "minecraft:random_chance",
-          "chance": 0.1
-        }
-      ]
+      "condition": {
+        "type": "minecraft:all_of",
+        "terms": [
+          {
+            "type": "minecraft:random_chance",
+            "chance": 0.1
+          }
+        ]
+      }
     },
     {
       "rolls": {
+        "type": "minecraft:uniform",
         "min": 1,
         "max": 3
       },
@@ -72,8 +77,7 @@
           "type": "minecraft:loot_table",
           "value": "stellarity:end_city/vault/ominous/equipment"
         }
-      ],
-      "conditions": []
+      ]
     },
     {
       "rolls": 1,
@@ -93,15 +97,23 @@
       "entries": [
         {
           "type": "minecraft:loot_table",
-          "value": "stellarity:item/music_disc/deviants_light_music_box"
+          "value": "stellarity:item/music_disc/deviants_light_music_box",
+          "condition": {
+            "type": "int_value_check",
+            "value": "stellarity:item_check/music_discs",
+            "test": 1
+          }
         }
       ],
-      "conditions": [
-        {
-          "condition": "minecraft:random_chance",
-          "chance": 0.25
-        }
-      ]
+      "condition": {
+        "type": "minecraft:all_of",
+        "terms": [
+          {
+            "type": "minecraft:random_chance",
+            "chance": 0.25
+          }
+        ]
+      }
     }
   ]
 }

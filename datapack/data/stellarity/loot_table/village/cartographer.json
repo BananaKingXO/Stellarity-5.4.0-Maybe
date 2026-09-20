@@ -18,9 +18,9 @@
           "type": "minecraft:item",
           "weight": 15,
           "name": "minecraft:paper",
-          "functions": [
+          "modifier": [
             {
-              "function": "minecraft:set_count",
+              "type": "minecraft:set_count",
               "count": {
                 "type": "minecraft:uniform",
                 "min": 2,
@@ -44,10 +44,11 @@
           "type": "minecraft:item",
           "weight": 4,
           "name": "minecraft:glass_pane",
-          "functions": [
+          "modifier": [
             {
-              "function": "minecraft:set_count",
+              "type": "minecraft:set_count",
               "count": {
+                "type": "minecraft:uniform",
                 "min": 1,
                 "max": 2
               }
@@ -58,13 +59,14 @@
     },
     {
       "rolls": {
+        "type": "minecraft:uniform",
         "min": -1,
         "max": 1
       },
       "entries": [
         {
           "type": "minecraft:loot_table",
-          "value": "stellarity:item/explorer_map/end_city"
+          "value": "stellarity:item/maps/end_city"
         }
       ]
     }

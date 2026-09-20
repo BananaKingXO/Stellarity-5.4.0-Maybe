@@ -5,10 +5,10 @@
       "entries": [
         {
           "type": "minecraft:item",
-          "name": "minecraft:amethyst_shard",
-          "functions": [
+          "name": "minecraft:endermite_spawn_egg",
+          "modifier": [
             {
-              "function": "minecraft:set_components",
+              "type": "minecraft:set_components",
               "components": {
                 "minecraft:item_model": "stellarity:enderite_shard",
                 "minecraft:custom_data": {
@@ -17,11 +17,13 @@
                 "minecraft:rarity": "uncommon",
                 "minecraft:item_name": {
                   "translate": "item.stellarity.enderite_shard"
-                }
+                },
+                "minecraft:provides_trim_material": "stellarity:enderite",
+                "!minecraft:entity_data": {}
               }
             },
             {
-              "function": "minecraft:set_lore",
+              "type": "minecraft:set_lore",
               "mode": "replace_all",
               "entity": "this",
               "lore": [
@@ -34,8 +36,9 @@
                 "",
                 {
                   "translate": "Stellarity",
-                  "color": "#CC26FF",
-                  "italic": true
+                  "color": "#eaa7ff",
+                  "font": "stellarity:tooltip",
+                  "italic": false
                 }
               ]
             }

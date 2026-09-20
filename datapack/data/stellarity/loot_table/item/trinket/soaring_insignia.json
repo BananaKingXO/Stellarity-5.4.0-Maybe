@@ -5,10 +5,10 @@
       "entries": [
         {
           "type": "minecraft:item",
-          "name": "minecraft:gold_nugget",
-          "functions": [
+          "name": "minecraft:endermite_spawn_egg",
+          "modifier": [
             {
-              "function": "minecraft:set_components",
+              "type": "minecraft:set_components",
               "components": {
                 "minecraft:enchantment_glint_override": true,
                 "minecraft:item_model": "stellarity:soaring_insignia",
@@ -24,11 +24,12 @@
                   "translate": "item.stellarity.soaring_insignia",
                   "color": "#FF76D0",
                   "italic": false
-                }
+                },
+                "!minecraft:entity_data": {}
               }
             },
             {
-              "function": "minecraft:set_lore",
+              "type": "minecraft:set_lore",
               "mode": "replace_all",
               "lore": [
                 "",
@@ -55,8 +56,9 @@
                 "",
                 {
                   "translate": "Stellarity",
-                  "color": "#CC26FF",
-                  "italic": true
+                  "color": "#eaa7ff",
+                  "font": "stellarity:tooltip",
+                  "italic": false
                 }
               ]
             }

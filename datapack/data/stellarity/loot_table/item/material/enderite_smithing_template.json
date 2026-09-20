@@ -5,10 +5,10 @@
       "entries": [
         {
           "type": "minecraft:item",
-          "name": "minecraft:jigsaw",
-          "functions": [
+          "name": "minecraft:endermite_spawn_egg",
+          "modifier": [
             {
-              "function": "minecraft:set_components",
+              "type": "minecraft:set_components",
               "components": {
                 "minecraft:item_model": "stellarity:enderite_smithing_template",
                 "minecraft:custom_data": {
@@ -19,11 +19,12 @@
                   "translate": "item.stellarity.enderite_smithing_template",
                   "color": "light_purple",
                   "italic": false
-                }
+                },
+                "!minecraft:entity_data": {}
               }
             },
             {
-              "function": "minecraft:set_lore",
+              "type": "minecraft:set_lore",
               "mode": "replace_all",
               "entity": "this",
               "lore": [
@@ -126,8 +127,9 @@
                 "",
                 {
                   "translate": "Stellarity",
-                  "color": "#CC26FF",
-                  "italic": true
+                  "color": "#eaa7ff",
+                  "font": "stellarity:tooltip",
+                  "italic": false
                 }
               ]
             }

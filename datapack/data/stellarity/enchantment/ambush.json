@@ -15,7 +15,9 @@
     "per_level_above_first": 17
   },
   "anvil_cost": 2,
-  "slots": ["mainhand"],
+  "slots": [
+    "mainhand"
+  ],
   "effects": {
     "minecraft:damage": [
       {
@@ -28,12 +30,12 @@
           }
         },
         "requirements": {
-          "condition": "minecraft:all_of",
+          "type": "minecraft:all_of",
           "terms": [
             {
-              "condition": "minecraft:inverted",
+              "type": "minecraft:inverted",
               "term": {
-                "condition": "minecraft:entity_properties",
+                "type": "minecraft:entity_properties",
                 "entity": "this",
                 "predicate": {
                   "nbt": "{NoAI:1b}"
@@ -41,33 +43,33 @@
               }
             },
             {
-              "condition": "minecraft:inverted",
+              "type": "minecraft:inverted",
               "term": {
-                "condition": "minecraft:entity_properties",
+                "type": "minecraft:entity_properties",
                 "entity": "this",
                 "predicate": {
-                  "type": "minecraft:player"
+                  "entity_type": "minecraft:player"
                 }
               }
             },
             {
-              "condition": "minecraft:inverted",
+              "type": "minecraft:inverted",
               "term": {
-                "condition": "minecraft:entity_properties",
+                "type": "minecraft:entity_properties",
                 "entity": "this",
                 "predicate": {
-                  "type": "#kohara:invalid_targets"
+                  "entity_type": "#kohara:invalid_targets"
                 }
               }
             },
             {
-              "condition": "minecraft:inverted",
+              "type": "minecraft:inverted",
               "term": {
-                "condition": "minecraft:entity_properties",
+                "type": "minecraft:entity_properties",
                 "entity": "this",
                 "predicate": {
                   "targeted_entity": {
-                    "type": "minecraft:player"
+                    "entity_type": "minecraft:player"
                   }
                 }
               }
@@ -257,12 +259,12 @@
           ]
         },
         "requirements": {
-          "condition": "minecraft:all_of",
+          "type": "minecraft:all_of",
           "terms": [
             {
-              "condition": "minecraft:inverted",
+              "type": "minecraft:inverted",
               "term": {
-                "condition": "minecraft:entity_properties",
+                "type": "minecraft:entity_properties",
                 "entity": "this",
                 "predicate": {
                   "nbt": "{NoAI:1b}"
@@ -270,33 +272,33 @@
               }
             },
             {
-              "condition": "minecraft:inverted",
+              "type": "minecraft:inverted",
               "term": {
-                "condition": "minecraft:entity_properties",
+                "type": "minecraft:entity_properties",
                 "entity": "this",
                 "predicate": {
-                  "type": "minecraft:player"
+                  "entity_type": "minecraft:player"
                 }
               }
             },
             {
-              "condition": "minecraft:inverted",
+              "type": "minecraft:inverted",
               "term": {
-                "condition": "minecraft:entity_properties",
+                "type": "minecraft:entity_properties",
                 "entity": "this",
                 "predicate": {
-                  "type": "#kohara:invalid_targets"
+                  "entity_type": "#kohara:invalid_targets"
                 }
               }
             },
             {
-              "condition": "minecraft:inverted",
+              "type": "minecraft:inverted",
               "term": {
-                "condition": "minecraft:entity_properties",
+                "type": "minecraft:entity_properties",
                 "entity": "this",
                 "predicate": {
                   "targeted_entity": {
-                    "type": "minecraft:player"
+                    "entity_type": "minecraft:player"
                   }
                 }
               }
@@ -316,15 +318,15 @@
           "pitch": 1
         },
         "requirements": {
-          "condition": "minecraft:all_of",
+          "type": "minecraft:all_of",
           "terms": [
             {
-              "condition": "minecraft:all_of",
+              "type": "minecraft:all_of",
               "terms": [
                 {
-                  "condition": "minecraft:inverted",
+                  "type": "minecraft:inverted",
                   "term": {
-                    "condition": "minecraft:entity_properties",
+                    "type": "minecraft:entity_properties",
                     "entity": "this",
                     "predicate": {
                       "nbt": "{NoAI:1b}"
@@ -332,33 +334,33 @@
                   }
                 },
                 {
-                  "condition": "minecraft:inverted",
+                  "type": "minecraft:inverted",
                   "term": {
-                    "condition": "minecraft:entity_properties",
+                    "type": "minecraft:entity_properties",
                     "entity": "this",
                     "predicate": {
-                      "type": "minecraft:player"
+                      "entity_type": "minecraft:player"
                     }
                   }
                 },
                 {
-                  "condition": "minecraft:inverted",
+                  "type": "minecraft:inverted",
                   "term": {
-                    "condition": "minecraft:entity_properties",
+                    "type": "minecraft:entity_properties",
                     "entity": "this",
                     "predicate": {
-                      "type": "#kohara:invalid_targets"
+                      "entity_type": "#kohara:invalid_targets"
                     }
                   }
                 },
                 {
-                  "condition": "minecraft:inverted",
+                  "type": "minecraft:inverted",
                   "term": {
-                    "condition": "minecraft:entity_properties",
+                    "type": "minecraft:entity_properties",
                     "entity": "this",
                     "predicate": {
                       "targeted_entity": {
-                        "type": "minecraft:player"
+                        "entity_type": "minecraft:player"
                       }
                     }
                   }
@@ -366,7 +368,7 @@
               ]
             },
             {
-              "condition": "minecraft:value_check",
+              "type": "minecraft:float_value_check",
               "value": {
                 "type": "minecraft:enchantment_level",
                 "amount": {
@@ -375,7 +377,7 @@
                   "per_level_above_first": 1
                 }
               },
-              "range": 1
+              "test": 1
             }
           ]
         }
@@ -392,15 +394,15 @@
           "pitch": 1
         },
         "requirements": {
-          "condition": "minecraft:all_of",
+          "type": "minecraft:all_of",
           "terms": [
             {
-              "condition": "minecraft:all_of",
+              "type": "minecraft:all_of",
               "terms": [
                 {
-                  "condition": "minecraft:inverted",
+                  "type": "minecraft:inverted",
                   "term": {
-                    "condition": "minecraft:entity_properties",
+                    "type": "minecraft:entity_properties",
                     "entity": "this",
                     "predicate": {
                       "nbt": "{NoAI:1b}"
@@ -408,33 +410,33 @@
                   }
                 },
                 {
-                  "condition": "minecraft:inverted",
+                  "type": "minecraft:inverted",
                   "term": {
-                    "condition": "minecraft:entity_properties",
+                    "type": "minecraft:entity_properties",
                     "entity": "this",
                     "predicate": {
-                      "type": "minecraft:player"
+                      "entity_type": "minecraft:player"
                     }
                   }
                 },
                 {
-                  "condition": "minecraft:inverted",
+                  "type": "minecraft:inverted",
                   "term": {
-                    "condition": "minecraft:entity_properties",
+                    "type": "minecraft:entity_properties",
                     "entity": "this",
                     "predicate": {
-                      "type": "#kohara:invalid_targets"
+                      "entity_type": "#kohara:invalid_targets"
                     }
                   }
                 },
                 {
-                  "condition": "minecraft:inverted",
+                  "type": "minecraft:inverted",
                   "term": {
-                    "condition": "minecraft:entity_properties",
+                    "type": "minecraft:entity_properties",
                     "entity": "this",
                     "predicate": {
                       "targeted_entity": {
-                        "type": "minecraft:player"
+                        "entity_type": "minecraft:player"
                       }
                     }
                   }
@@ -442,7 +444,7 @@
               ]
             },
             {
-              "condition": "minecraft:value_check",
+              "type": "minecraft:float_value_check",
               "value": {
                 "type": "minecraft:enchantment_level",
                 "amount": {
@@ -451,7 +453,7 @@
                   "per_level_above_first": 1
                 }
               },
-              "range": 2
+              "test": 2
             }
           ]
         }
@@ -468,15 +470,15 @@
           "pitch": 1
         },
         "requirements": {
-          "condition": "minecraft:all_of",
+          "type": "minecraft:all_of",
           "terms": [
             {
-              "condition": "minecraft:all_of",
+              "type": "minecraft:all_of",
               "terms": [
                 {
-                  "condition": "minecraft:inverted",
+                  "type": "minecraft:inverted",
                   "term": {
-                    "condition": "minecraft:entity_properties",
+                    "type": "minecraft:entity_properties",
                     "entity": "this",
                     "predicate": {
                       "nbt": "{NoAI:1b}"
@@ -484,33 +486,33 @@
                   }
                 },
                 {
-                  "condition": "minecraft:inverted",
+                  "type": "minecraft:inverted",
                   "term": {
-                    "condition": "minecraft:entity_properties",
+                    "type": "minecraft:entity_properties",
                     "entity": "this",
                     "predicate": {
-                      "type": "minecraft:player"
+                      "entity_type": "minecraft:player"
                     }
                   }
                 },
                 {
-                  "condition": "minecraft:inverted",
+                  "type": "minecraft:inverted",
                   "term": {
-                    "condition": "minecraft:entity_properties",
+                    "type": "minecraft:entity_properties",
                     "entity": "this",
                     "predicate": {
-                      "type": "#kohara:invalid_targets"
+                      "entity_type": "#kohara:invalid_targets"
                     }
                   }
                 },
                 {
-                  "condition": "minecraft:inverted",
+                  "type": "minecraft:inverted",
                   "term": {
-                    "condition": "minecraft:entity_properties",
+                    "type": "minecraft:entity_properties",
                     "entity": "this",
                     "predicate": {
                       "targeted_entity": {
-                        "type": "minecraft:player"
+                        "entity_type": "minecraft:player"
                       }
                     }
                   }
@@ -518,7 +520,7 @@
               ]
             },
             {
-              "condition": "minecraft:value_check",
+              "type": "minecraft:float_value_check",
               "value": {
                 "type": "minecraft:enchantment_level",
                 "amount": {
@@ -527,9 +529,7 @@
                   "per_level_above_first": 1
                 }
               },
-              "range": {
-                "min": 3
-              }
+              "test": 3
             }
           ]
         }

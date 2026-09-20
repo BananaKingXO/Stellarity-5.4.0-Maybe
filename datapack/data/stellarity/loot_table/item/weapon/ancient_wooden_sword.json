@@ -6,9 +6,9 @@
         {
           "type": "minecraft:item",
           "name": "minecraft:wooden_sword",
-          "functions": [
+          "modifier": [
             {
-              "function": "minecraft:set_lore",
+              "type": "minecraft:set_lore",
               "lore": [
                 "",
                 {
@@ -19,14 +19,15 @@
                 "",
                 {
                   "translate": "Stellarity",
-                  "color": "#CC26FF",
-                  "italic": true
+                  "color": "#eaa7ff",
+                  "font": "stellarity:tooltip",
+                  "italic": false
                 }
               ],
               "mode": "replace_all"
             },
             {
-              "function": "minecraft:set_attributes",
+              "type": "minecraft:set_attributes",
               "modifiers": [
                 {
                   "id": "minecraft:base_attack_damage",
@@ -45,7 +46,7 @@
               ]
             },
             {
-              "function": "minecraft:set_components",
+              "type": "minecraft:set_components",
               "components": {
                 "minecraft:custom_data": {
                   "stellarity:item": "alpha_wooden_sword"
@@ -56,13 +57,16 @@
                 },
                 "minecraft:unbreakable": {},
                 "tooltip_display": {
-                  "hidden_components": ["unbreakable"]
+                  "hidden_components": [
+                    "unbreakable"
+                  ]
                 },
                 "minecraft:item_name": {
                   "translate": "item.stellarity.ancient_wooden_sword",
                   "color": "white",
                   "italic": false
-                }
+                },
+                "minecraft:blocks_attacks": {}
               }
             }
           ]

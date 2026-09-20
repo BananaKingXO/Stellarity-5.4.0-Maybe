@@ -7,16 +7,22 @@
         {
           "type": "minecraft:loot_table",
           "value": "stellarity:item/food/fish/amethyst_budfish",
-          "weight": 16
+          "weight": 16,
+          "condition": {
+            "type": "int_value_check",
+            "value": "stellarity:item_check/food/fish/amethyst_budfish",
+            "test": 1
+          }
         },
         {
           "type": "minecraft:item",
           "name": "minecraft:amethyst_shard",
           "weight": 5,
-          "functions": [
+          "modifier": [
             {
-              "function": "minecraft:set_count",
+              "type": "minecraft:set_count",
               "count": {
+                "type": "minecraft:uniform",
                 "min": 2,
                 "max": 4
               }
@@ -27,10 +33,11 @@
           "type": "minecraft:item",
           "name": "minecraft:quartz",
           "weight": 5,
-          "functions": [
+          "modifier": [
             {
-              "function": "minecraft:set_count",
+              "type": "minecraft:set_count",
               "count": {
+                "type": "minecraft:uniform",
                 "min": 3,
                 "max": 6
               }
@@ -41,10 +48,11 @@
           "type": "minecraft:item",
           "name": "minecraft:amethyst_block",
           "weight": 3,
-          "functions": [
+          "modifier": [
             {
-              "function": "minecraft:set_count",
+              "type": "minecraft:set_count",
               "count": {
+                "type": "minecraft:uniform",
                 "min": 2,
                 "max": 3
               }

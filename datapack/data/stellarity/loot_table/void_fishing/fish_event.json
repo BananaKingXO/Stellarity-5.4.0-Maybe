@@ -20,21 +20,18 @@
           "value": "stellarity:void_fishing/fish"
         }
       ],
-      "conditions": [
-        {
-          "condition": "minecraft:value_check",
-          "value": {
-            "type": "minecraft:score",
-            "target": {
-              "type": "minecraft:fixed",
-              "name": "#luck_of_the_sea"
-            },
-            "score": "stellarity.misc",
-            "scale": 1
+      "condition": {
+        "type": "minecraft:int_value_check",
+        "value": {
+          "type": "minecraft:score",
+          "target": {
+            "type": "minecraft:fixed",
+            "name": "#luck_of_the_sea"
           },
-          "range": 0
-        }
-      ]
+          "score": "stellarity.misc"
+        },
+        "test": 0
+      }
     },
     {
       "rolls": 1,
@@ -55,21 +52,18 @@
           "value": "stellarity:void_fishing/fish"
         }
       ],
-      "conditions": [
-        {
-          "condition": "minecraft:value_check",
-          "value": {
-            "type": "minecraft:score",
-            "target": {
-              "type": "minecraft:fixed",
-              "name": "#luck_of_the_sea"
-            },
-            "score": "stellarity.misc",
-            "scale": 1
+      "condition": {
+        "type": "minecraft:int_value_check",
+        "value": {
+          "type": "minecraft:score",
+          "target": {
+            "type": "minecraft:fixed",
+            "name": "#luck_of_the_sea"
           },
-          "range": 1
-        }
-      ]
+          "score": "stellarity.misc"
+        },
+        "test": 1
+      }
     },
     {
       "rolls": 1,
@@ -90,21 +84,18 @@
           "value": "stellarity:void_fishing/fish"
         }
       ],
-      "conditions": [
-        {
-          "condition": "minecraft:value_check",
-          "value": {
-            "type": "minecraft:score",
-            "target": {
-              "type": "minecraft:fixed",
-              "name": "#luck_of_the_sea"
-            },
-            "score": "stellarity.misc",
-            "scale": 1
+      "condition": {
+        "type": "minecraft:int_value_check",
+        "value": {
+          "type": "minecraft:score",
+          "target": {
+            "type": "minecraft:fixed",
+            "name": "#luck_of_the_sea"
           },
-          "range": 2
-        }
-      ]
+          "score": "stellarity.misc"
+        },
+        "test": 2
+      }
     },
     {
       "rolls": 1,
@@ -125,21 +116,18 @@
           "value": "stellarity:void_fishing/fish"
         }
       ],
-      "conditions": [
-        {
-          "condition": "minecraft:value_check",
-          "value": {
-            "type": "minecraft:score",
-            "target": {
-              "type": "minecraft:fixed",
-              "name": "#luck_of_the_sea"
-            },
-            "score": "stellarity.misc",
-            "scale": 1
+      "condition": {
+        "type": "minecraft:int_value_check",
+        "value": {
+          "type": "minecraft:score",
+          "target": {
+            "type": "minecraft:fixed",
+            "name": "#luck_of_the_sea"
           },
-          "range": 3
-        }
-      ]
+          "score": "stellarity.misc"
+        },
+        "test": 3
+      }
     },
     {
       "rolls": 1,
@@ -160,21 +148,18 @@
           "value": "stellarity:void_fishing/fish"
         }
       ],
-      "conditions": [
-        {
-          "condition": "minecraft:value_check",
-          "value": {
-            "type": "minecraft:score",
-            "target": {
-              "type": "minecraft:fixed",
-              "name": "#luck_of_the_sea"
-            },
-            "score": "stellarity.misc",
-            "scale": 1
+      "condition": {
+        "type": "minecraft:int_value_check",
+        "value": {
+          "type": "minecraft:score",
+          "target": {
+            "type": "minecraft:fixed",
+            "name": "#luck_of_the_sea"
           },
-          "range": 4
-        }
-      ]
+          "score": "stellarity.misc"
+        },
+        "test": 4
+      }
     },
     {
       "rolls": 1,
@@ -195,21 +180,18 @@
           "value": "stellarity:void_fishing/fish"
         }
       ],
-      "conditions": [
-        {
-          "condition": "minecraft:value_check",
-          "value": {
-            "type": "minecraft:score",
-            "target": {
-              "type": "minecraft:fixed",
-              "name": "#luck_of_the_sea"
-            },
-            "score": "stellarity.misc",
-            "scale": 1
+      "condition": {
+        "type": "minecraft:int_value_check",
+        "value": {
+          "type": "minecraft:score",
+          "target": {
+            "type": "minecraft:fixed",
+            "name": "#luck_of_the_sea"
           },
-          "range": 5
-        }
-      ]
+          "score": "stellarity.misc"
+        },
+        "test": 5
+      }
     },
     {
       "rolls": 1,
@@ -230,21 +212,18 @@
           "value": "stellarity:void_fishing/fish"
         }
       ],
-      "conditions": [
-        {
-          "condition": "minecraft:value_check",
-          "value": {
-            "type": "minecraft:score",
-            "target": {
-              "type": "minecraft:fixed",
-              "name": "#luck_of_the_sea"
-            },
-            "score": "stellarity.misc",
-            "scale": 1
+      "condition": {
+        "type": "minecraft:int_value_check",
+        "value": {
+          "type": "minecraft:score",
+          "target": {
+            "type": "minecraft:fixed",
+            "name": "#luck_of_the_sea"
           },
-          "range": 6
-        }
-      ]
+          "score": "stellarity.misc"
+        },
+        "test": 6
+      }
     },
     {
       "rolls": 1,
@@ -265,21 +244,18 @@
           "value": "stellarity:void_fishing/fish"
         }
       ],
-      "conditions": [
-        {
-          "condition": "minecraft:value_check",
-          "value": {
-            "type": "minecraft:score",
-            "target": {
-              "type": "minecraft:fixed",
-              "name": "#luck_of_the_sea"
-            },
-            "score": "stellarity.misc",
-            "scale": 1
+      "condition": {
+        "type": "minecraft:int_value_check",
+        "value": {
+          "type": "minecraft:score",
+          "target": {
+            "type": "minecraft:fixed",
+            "name": "#luck_of_the_sea"
           },
-          "range": 7
-        }
-      ]
+          "score": "stellarity.misc"
+        },
+        "test": 7
+      }
     },
     {
       "rolls": 1,
@@ -300,21 +276,18 @@
           "value": "stellarity:void_fishing/fish"
         }
       ],
-      "conditions": [
-        {
-          "condition": "minecraft:value_check",
-          "value": {
-            "type": "minecraft:score",
-            "target": {
-              "type": "minecraft:fixed",
-              "name": "#luck_of_the_sea"
-            },
-            "score": "stellarity.misc",
-            "scale": 1
+      "condition": {
+        "type": "minecraft:int_value_check",
+        "value": {
+          "type": "minecraft:score",
+          "target": {
+            "type": "minecraft:fixed",
+            "name": "#luck_of_the_sea"
           },
-          "range": 8
-        }
-      ]
+          "score": "stellarity.misc"
+        },
+        "test": 8
+      }
     },
     {
       "rolls": 1,
@@ -335,21 +308,18 @@
           "value": "stellarity:void_fishing/fish"
         }
       ],
-      "conditions": [
-        {
-          "condition": "minecraft:value_check",
-          "value": {
-            "type": "minecraft:score",
-            "target": {
-              "type": "minecraft:fixed",
-              "name": "#luck_of_the_sea"
-            },
-            "score": "stellarity.misc",
-            "scale": 1
+      "condition": {
+        "type": "minecraft:int_value_check",
+        "value": {
+          "type": "minecraft:score",
+          "target": {
+            "type": "minecraft:fixed",
+            "name": "#luck_of_the_sea"
           },
-          "range": 9
-        }
-      ]
+          "score": "stellarity.misc"
+        },
+        "test": 9
+      }
     },
     {
       "rolls": 1,
@@ -370,23 +340,20 @@
           "value": "stellarity:void_fishing/fish"
         }
       ],
-      "conditions": [
-        {
-          "condition": "minecraft:value_check",
-          "value": {
-            "type": "minecraft:score",
-            "target": {
-              "type": "minecraft:fixed",
-              "name": "#luck_of_the_sea"
-            },
-            "score": "stellarity.misc",
-            "scale": 1
+      "condition": {
+        "type": "minecraft:int_value_check",
+        "value": {
+          "type": "minecraft:score",
+          "target": {
+            "type": "minecraft:fixed",
+            "name": "#luck_of_the_sea"
           },
-          "range": {
-            "min": 10
-          }
+          "score": "stellarity.misc"
+        },
+        "test": {
+          "min": 10
         }
-      ]
+      }
     }
   ]
 }

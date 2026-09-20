@@ -16,8 +16,9 @@
       "\n\n",
       {
         "translate": "Stellarity",
-        "color": "#CC26FF",
-        "italic": true
+        "color": "#eaa7ff",
+        "font": "stellarity:tooltip",
+        "italic": false
       }
     ],
     "frame": "challenge",
@@ -31,7 +32,8 @@
       "trigger": "minecraft:used_totem",
       "conditions": {
         "player": {
-          "location": {
+          "type": "minecraft:location_check",
+          "predicate": {
             "position": {
               "y": {
                 "max": -32
@@ -41,7 +43,9 @@
           }
         },
         "item": {
-          "items": ["minecraft:totem_of_undying"]
+          "items": [
+            "minecraft:totem_of_undying"
+          ]
         }
       }
     }

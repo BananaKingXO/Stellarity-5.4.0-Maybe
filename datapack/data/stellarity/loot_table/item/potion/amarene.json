@@ -6,9 +6,9 @@
         {
           "type": "minecraft:item",
           "name": "minecraft:potion",
-          "functions": [
+          "modifier": [
             {
-              "function": "minecraft:set_components",
+              "type": "minecraft:set_components",
               "components": {
                 "minecraft:potion_contents": {
                   "custom_color": 13176087,
@@ -52,27 +52,28 @@
               }
             },
             {
-              "function": "minecraft:set_lore",
+              "type": "minecraft:set_lore",
               "mode": "replace_all",
               "entity": "this",
               "lore": [
                 "",
                 {
-                  "translate": "item.stellarity.amarene.description",
+                  "translate": "item.minecraft.potion.effect.stellarity.amarene.description",
                   "italic": false,
                   "color": "#EEEEEE"
                 },
                 "",
                 {
-                  "translate": "item.stellarity.amarene.flavor_text",
+                  "translate": "item.minecraft.potion.effect.stellarity.amarene.flavor_text",
                   "italic": true,
                   "color": "#EEEEEE"
                 },
                 "",
                 {
                   "translate": "Stellarity",
-                  "color": "#CC26FF",
-                  "italic": true
+                  "color": "#eaa7ff",
+                  "font": "stellarity:tooltip",
+                  "italic": false
                 }
               ]
             }

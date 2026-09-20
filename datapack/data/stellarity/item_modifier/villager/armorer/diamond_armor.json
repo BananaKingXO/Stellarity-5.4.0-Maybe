@@ -1,39 +1,65 @@
-[
-  {
-    "function": "minecraft:set_components",
-    "components": {
-      "minecraft:trim": {
-        "material": "minecraft:emerald",
-        "pattern": "minecraft:eye"
-      }
-    },
-    "conditions": [
-      {
-        "condition": "minecraft:random_chance",
+{
+  "type": "minecraft:sequence",
+  "functions": [
+    {
+      "type": "minecraft:set_components",
+      "components": {
+        "minecraft:trim": {
+          "material": "minecraft:emerald",
+          "pattern": "minecraft:eye"
+        }
+      },
+      "condition": {
+        "type": "minecraft:random_chance",
         "chance": 0.5
       }
-    ]
-  },
-  {
-    "function": "minecraft:set_components",
-    "components": {
-      "minecraft:trim": {
-        "material": "minecraft:amethyst",
-        "pattern": "minecraft:eye"
-      }
     },
-    "conditions": [
-      {
-        "condition": "minecraft:random_chance",
+    {
+      "type": "minecraft:set_components",
+      "components": {
+        "minecraft:trim": {
+          "material": "minecraft:amethyst",
+          "pattern": "minecraft:eye"
+        }
+      },
+      "condition": {
+        "type": "minecraft:random_chance",
         "chance": 0.5
       }
-    ]
-  },
-  {
-    "function": "minecraft:enchant_with_levels",
-    "levels": {
-      "min": 15,
-      "max": 31
+    },
+    {
+      "type": "minecraft:set_components",
+      "components": {
+        "minecraft:trim": {
+          "material": "stellarity:enderite",
+          "pattern": "minecraft:eye"
+        }
+      },
+      "condition": {
+        "type": "minecraft:random_chance",
+        "chance": 0.5
+      }
+    },
+    {
+      "type": "minecraft:set_components",
+      "components": {
+        "minecraft:trim": {
+          "material": "stellarity:chorus",
+          "pattern": "minecraft:eye"
+        }
+      },
+      "condition": {
+        "type": "minecraft:random_chance",
+        "chance": 0.5
+      }
+    },
+    {
+      "type": "minecraft:enchant_with_levels",
+      "levels": {
+        "type": "minecraft:uniform",
+        "min": 15,
+        "max": 31
+      }
     }
-  }
-]
+  ]
+}

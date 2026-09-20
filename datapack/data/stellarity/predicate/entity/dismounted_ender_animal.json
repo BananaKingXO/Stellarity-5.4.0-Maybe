@@ -1,12 +1,12 @@
 {
-  "condition": "inverted",
+  "type": "inverted",
 
   "term": {
-    "condition": "entity_properties",
+    "type": "entity_properties",
     "entity": "this",
     "predicate": {
       "vehicle": {
-        "type": "#stellarity:end_variant_animals"
+        "entity_type": "#stellarity:end_variant_animals"
       }
     }
   }

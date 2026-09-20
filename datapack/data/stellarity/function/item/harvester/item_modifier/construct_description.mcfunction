@@ -7,6 +7,7 @@
 # Also, the values need to be updated anyway
   data remove storage stellarity:temp harvester.item
   data modify storage stellarity:temp harvester.item set from entity @s SelectedItem.components
+  data modify storage stellarity:temp harvester.custom_data set from storage stellarity:temp harvester.item."minecraft:custom_data"
   execute store result score #ability_count stellarity.misc run data get storage stellarity:temp harvester.item."minecraft:custom_data"."stellarity:harvester".abilities
   execute store result score #damage stellarity.misc run data get storage stellarity:temp harvester.item."minecraft:custom_data"."stellarity:harvester".damage 100
 
@@ -42,7 +43,7 @@ execute if score #damage stellarity.misc matches 1200 unless score #ability_coun
 execute if score #damage stellarity.misc matches 1200 unless score #ability_count stellarity.misc matches 3 run data modify storage stellarity:temp harvester.lore append value {"translate": "item.stellarity.harvester.description.12","color": "#EEEEEE","italic": false}
 
 # Add an empty line
-  execute if predicate {"condition": "minecraft:inverted","term": {"condition": "minecraft:all_of","terms": [{"condition": "minecraft:value_check","value": {"type": "minecraft:score","target": {"type": "minecraft:fixed","name": "#damage"},"score": "stellarity.misc"},"range": 1200},{"condition": "minecraft:value_check","value": {"type": "minecraft:score","target": {"type": "minecraft:fixed","name": "#ability_count"},"score": "stellarity.misc"},"range": 3}]}} run data modify storage stellarity:temp harvester.lore append value {"text":""}
+  execute if predicate {"type": "minecraft:inverted","term": {"type": "minecraft:all_of","terms": [{"type": "minecraft:int_value_check","value": {"type": "minecraft:score","target": {"type": "minecraft:fixed","name": "#damage"},"score": "stellarity.misc"},"test": 1200},{"type": "minecraft:int_value_check","value": {"type": "minecraft:score","target": {"type": "minecraft:fixed","name": "#ability_count"},"score": "stellarity.misc"},"test": 3}]}} run data modify storage stellarity:temp harvester.lore append value {"text":""}
 
 # Append abilities
   execute if data storage stellarity:temp {harvester:{custom_data:{"stellarity:harvester":{abilities:["piercing_cold"]}}}} run data modify storage stellarity:temp harvester.lore append value {"translate":"item.stellarity.harvester.ability.tooltip","color":"#EEEEEE","italic":false,"with":[{"translate":"item.stellarity.harvester.ability.piercing_cold","color":"#4BC6FF","italic":false},{"translate":"item.stellarity.harvester.ability.known","color":"#F466CC","italic":false,"bold":true}]}
@@ -60,7 +61,7 @@ execute if score #damage stellarity.misc matches 1200 unless score #ability_coun
 # Append the usual crap
   data modify storage stellarity:temp harvester.lore append value {"translate": "items.stellarity.developer","color": "#BA02D7","italic": false}
   data modify storage stellarity:temp harvester.lore append value {"text":""}
-  data modify storage stellarity:temp harvester.lore append value {"translate": "Stellarity","color": "#CC26FF","italic": true}
+  data modify storage stellarity:temp harvester.lore append value {"translate": "Stellarity", "color": "#eaa7ff", "font": "stellarity:tooltip", "italic": false}
 
 # And then finally modify the description
   function stellarity:item/harvester/item_modifier/update_description with storage stellarity:temp harvester

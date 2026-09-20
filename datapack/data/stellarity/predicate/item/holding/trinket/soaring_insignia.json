@@ -1,10 +1,9 @@
 {
-  "condition": "minecraft:entity_properties",
+  "type": "minecraft:entity_properties",
   "entity": "this",
   "predicate": {
     "slots": {
       "container.*": {
-        "items": ["minecraft:gold_nugget"],
         "predicates": {
           "minecraft:custom_data": {
             "stellarity:item": "soaring_insignia"

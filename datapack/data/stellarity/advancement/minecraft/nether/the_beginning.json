@@ -4,7 +4,12 @@
       "id": "minecraft:player_head",
       "components": {
         "minecraft:profile": {
-          "id": [338825254, -1207875601, -1991448209, 1955652830],
+          "id": [
+            338825254,
+            -1207875601,
+            -1991448209,
+            1955652830
+          ],
           "properties": [
             {
               "name": "textures",
@@ -25,8 +30,9 @@
       "\n\n",
       {
         "translate": "Stellarity",
-        "color": "#CC26FF",
-        "italic": true
+        "color": "#eaa7ff",
+        "font": "stellarity:tooltip",
+        "italic": false
       }
     ],
     "frame": "task",
@@ -40,9 +46,13 @@
       "trigger": "minecraft:player_killed_entity",
       "conditions": {
         "entity": {
-          "type": "minecraft:wither",
-          "location": {
-            "dimension": "minecraft:the_end"
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {
+            "entity_type": "minecraft:wither",
+            "location": {
+              "dimension": "minecraft:the_end"
+            }
           }
         }
       }

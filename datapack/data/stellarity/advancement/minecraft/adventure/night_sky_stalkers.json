@@ -13,8 +13,9 @@
       "\n\n",
       {
         "translate": "Stellarity",
-        "color": "#CC26FF",
-        "italic": true
+        "color": "#eaa7ff",
+        "font": "stellarity:tooltip",
+        "italic": false
       }
     ]
   },
@@ -24,7 +25,11 @@
       "trigger": "minecraft:player_killed_entity",
       "conditions": {
         "entity": {
-          "type": "minecraft:phantom"
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {
+            "entity_type": "minecraft:phantom"
+          }
         }
       }
     }

@@ -7,10 +7,11 @@
         {
           "type": "minecraft:loot_table",
           "value": "stellarity:item/material/enderite_shard",
-          "functions": [
+          "modifier": [
             {
-              "function": "minecraft:set_count",
+              "type": "minecraft:set_count",
               "count": {
+                "type": "minecraft:uniform",
                 "min": 2,
                 "max": 5
               }
@@ -21,6 +22,7 @@
     },
     {
       "rolls": {
+        "type": "minecraft:uniform",
         "min": 3,
         "max": 4
       },
@@ -34,10 +36,11 @@
           "type": "minecraft:item",
           "name": "minecraft:emerald",
           "weight": 8,
-          "functions": [
+          "modifier": [
             {
-              "function": "minecraft:set_count",
+              "type": "minecraft:set_count",
               "count": {
+                "type": "minecraft:uniform",
                 "min": 1,
                 "max": 2
               }
@@ -53,10 +56,11 @@
           "type": "minecraft:item",
           "name": "minecraft:book",
           "quality": 1,
-          "functions": [
+          "modifier": [
             {
-              "function": "minecraft:enchant_with_levels",
+              "type": "minecraft:enchant_with_levels",
               "levels": {
+                "type": "minecraft:uniform",
                 "min": 30,
                 "max": 40
               },
@@ -68,6 +72,7 @@
     },
     {
       "rolls": {
+        "type": "minecraft:uniform",
         "min": 1,
         "max": 2
       },
@@ -90,72 +95,86 @@
           "name": "minecraft:iron_boots"
         }
       ],
-      "functions": [
+      "modifier": [
         {
-          "function": "minecraft:enchant_with_levels",
+          "type": "minecraft:enchant_with_levels",
           "levels": {
+            "type": "minecraft:uniform",
             "min": 20,
             "max": 32
           },
           "options": "#minecraft:on_random_loot",
-          "conditions": [
-            {
-              "condition": "minecraft:random_chance",
-              "chance": 0.5
-            }
-          ]
+          "condition": {
+            "type": "minecraft:all_of",
+            "terms": [
+              {
+                "type": "minecraft:random_chance",
+                "chance": 0.5
+              }
+            ]
+          }
         },
         {
-          "function": "minecraft:set_damage",
+          "type": "minecraft:set_damage",
           "damage": {
+            "type": "minecraft:uniform",
             "min": 0.4,
             "max": 0.88
           }
         },
         {
-          "function": "minecraft:set_components",
+          "type": "minecraft:set_components",
           "components": {
             "minecraft:trim": {
               "material": "minecraft:iron",
               "pattern": "minecraft:vex"
             }
           },
-          "conditions": [
-            {
-              "condition": "minecraft:random_chance",
-              "chance": 0.3333
-            }
-          ]
+          "condition": {
+            "type": "minecraft:any_of",
+            "terms": [
+              {
+                "type": "minecraft:random_chance",
+                "chance": 0.3333
+              }
+            ]
+          }
         },
         {
-          "function": "minecraft:set_components",
+          "type": "minecraft:set_components",
           "components": {
             "minecraft:trim": {
               "material": "minecraft:gold",
               "pattern": "minecraft:vex"
             }
           },
-          "conditions": [
-            {
-              "condition": "minecraft:random_chance",
-              "chance": 0.3333
-            }
-          ]
+          "condition": {
+            "type": "minecraft:all_of",
+            "terms": [
+              {
+                "type": "minecraft:random_chance",
+                "chance": 0.3333
+              }
+            ]
+          }
         },
         {
-          "function": "minecraft:set_components",
+          "type": "minecraft:set_components",
           "components": {
             "minecraft:trim": {
               "material": "minecraft:emerald",
               "pattern": "minecraft:vex"
             }
           },
-          "conditions": [
-            {
-              "condition": "minecraft:random_chance",
-              "chance": 0.3333
-            }
-          ]
+          "condition": {
+            "type": "minecraft:all_of",
+            "terms": [
+              {
+                "type": "minecraft:random_chance",
+                "chance": 0.3333
+              }
+            ]
+          }
         }
       ]
     },
@@ -164,12 +183,13 @@
       "entries": [
         {
           "type": "minecraft:loot_table",
-          "value": "stellarity:item/explorer_map/village"
+          "value": "stellarity:item/maps/village"
         }
       ]
     },
     {
       "rolls": {
+        "type": "minecraft:uniform",
         "min": 1,
         "max": 2
       },
@@ -184,11 +204,19 @@
         },
         {
           "type": "minecraft:item",
+          "name": "minecraft:iron_spear"
+        },
+        {
+          "type": "minecraft:item",
           "name": "minecraft:diamond_axe"
         },
         {
           "type": "minecraft:item",
           "name": "minecraft:diamond_sword"
+        },
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:diamond_spear"
         },
         {
           "type": "minecraft:item",
@@ -199,24 +227,29 @@
           "name": "minecraft:shield"
         }
       ],
-      "functions": [
+      "modifier": [
         {
-          "function": "minecraft:enchant_with_levels",
+          "type": "minecraft:enchant_with_levels",
           "levels": {
+            "type": "minecraft:uniform",
             "min": 20,
             "max": 32
           },
           "options": "#minecraft:on_random_loot",
-          "conditions": [
-            {
-              "condition": "minecraft:random_chance",
-              "chance": 0.5
-            }
-          ]
+          "condition": {
+            "type": "minecraft:all_of",
+            "terms": [
+              {
+                "type": "minecraft:random_chance",
+                "chance": 0.5
+              }
+            ]
+          }
         },
         {
-          "function": "minecraft:set_damage",
+          "type": "minecraft:set_damage",
           "damage": {
+            "type": "minecraft:uniform",
             "min": 0.4,
             "max": 0.88
           }
@@ -229,10 +262,11 @@
         {
           "type": "minecraft:item",
           "name": "minecraft:arrow",
-          "functions": [
+          "modifier": [
             {
-              "function": "minecraft:set_count",
+              "type": "minecraft:set_count",
               "count": {
+                "type": "minecraft:uniform",
                 "min": 9,
                 "max": 18
               }
@@ -243,6 +277,7 @@
     },
     {
       "rolls": {
+        "type": "minecraft:uniform",
         "min": 2,
         "max": 3
       },
@@ -251,9 +286,9 @@
           "type": "minecraft:item",
           "name": "minecraft:splash_potion",
           "weight": 8,
-          "functions": [
+          "modifier": [
             {
-              "function": "minecraft:set_potion",
+              "type": "minecraft:set_potion",
               "id": "minecraft:long_regeneration"
             }
           ]
@@ -262,9 +297,9 @@
           "type": "minecraft:item",
           "name": "minecraft:splash_potion",
           "weight": 8,
-          "functions": [
+          "modifier": [
             {
-              "function": "minecraft:set_potion",
+              "type": "minecraft:set_potion",
               "id": "minecraft:strong_healing"
             }
           ]
@@ -273,20 +308,31 @@
           "type": "minecraft:loot_table",
           "value": "stellarity:item/food/chorus_pie",
           "weight": 22,
-          "functions": [
+          "modifier": [
             {
-              "function": "minecraft:set_count",
+              "type": "minecraft:set_count",
               "count": {
+                "type": "minecraft:uniform",
                 "min": 1,
                 "max": 2
               }
             }
-          ]
+          ],
+          "condition": {
+            "type": "int_value_check",
+            "value": "stellarity:item_check/food/chorus_pie",
+            "test": 1
+          }
         },
         {
           "type": "minecraft:loot_table",
           "value": "stellarity:item/food/chorus_juice",
-          "weight": 7
+          "weight": 7,
+          "condition": {
+            "type": "int_value_check",
+            "value": "stellarity:item_check/food/chorus_juice",
+            "test": 1
+          }
         },
         {
           "type": "minecraft:alternatives",
@@ -294,12 +340,15 @@
             {
               "type": "minecraft:item",
               "name": "minecraft:enchanted_golden_apple",
-              "conditions": [
-                {
-                  "condition": "minecraft:random_chance",
-                  "chance": 0.1
-                }
-              ]
+              "condition": {
+                "type": "minecraft:all_of",
+                "terms": [
+                  {
+                    "type": "minecraft:random_chance",
+                    "chance": 0.1
+                  }
+                ]
+              }
             },
             {
               "type": "minecraft:item",

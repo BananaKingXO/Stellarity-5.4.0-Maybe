@@ -6,7 +6,10 @@
     scoreboard objectives remove stellarity.config.enable_totem_void_saving
     scoreboard objectives remove stellarity.config.dragon_health
     scoreboard objectives remove stellarity.config.shulking_health
-    scoreboard objectives remove stellarity.config.empress_of_light_health
+    scoreboard objectives remove stellarity.config.nighttime_empress_of_light_health
+    scoreboard objectives remove stellarity.config.daytime_empress_of_light_health
+    scoreboard objectives remove stellarity.config.radiant_empress_of_light_health
+    scoreboard objectives remove stellarity.config.harvester_mb_health
     scoreboard objectives remove stellarity.config.allow_disenchanting
     scoreboard objectives remove stellarity.config.track_loop_delay.empress_of_light
     scoreboard objectives remove stellarity.config.track_loop_delay.dragon
@@ -69,6 +72,9 @@
 
           # Fluffy Hammer
             scoreboard objectives remove stellarity.item.fluffy_hammer.throw_cooldown
+
+          # Void Pendant
+          scoreboard objectives remove stellarity.item.void_pendant.glow.cooldown
 
           scoreboard objectives remove stellarity.item.satchel_of_voids.cooldown
 
